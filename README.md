@@ -1,4 +1,4 @@
-# ⚡ Local LLM Directory & Benchmark Report (2025)
+   # ⚡ Local LLM Directory & Benchmark Report (2025)
 
 **A curated guide to the state-of-the-art Large Language Models you can run locally, backed by NVIDIA DGX, RTX 50-Series, and Apple Silicon benchmarks.**
 
@@ -17,6 +17,7 @@ Based on strictly analyzed decode speeds (Tokens Per Second):
 ---
 
 ## 📂 The Model Directory
+<img width="2816" height="1536" alt="Gemini_Generated_Image_l2zgmpl2zgmpl2zg" src="https://github.com/user-attachments/assets/709a0b05-a883-4307-830c-e3d7d9b1f3e7" />
 
 ### 🟢 Lightweight Class (Laptop Friendly)
 *Best for: 8GB - 16GB RAM Laptops (MacBook Air, Standard RTX Laptops)*
